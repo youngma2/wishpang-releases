@@ -1,11 +1,14 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4",
+  "versionCode": 5,
+  "versionName": "0.41",
   "notes": [
-    "부모 화면에서 새 딜 직접 만들기를 없앴어요. 새 딜은 아이만 제안하고, 부모는 수락하거나 고쳐서 제안만 해요.",
-    "앱을 열 때 새 버전이 있으면 업데이트 안내가 떠요. 옵션 탭 [업데이트 확인]으로도 확인할 수 있어요."
+    "옵션 탭에 [테스트 데이터 초기화] 버튼을 넣었어요. 누르면 데모 기록이 처음 샘플 상태로 돌아가요.",
+    "아이 [엄마·아빠께 똑똑!] 확인 부탁과 24시간 미확인 시 자동 합격, 사진 최대 7일 임시 보관 후 삭제를 넣었어요.",
+    "아이 화면 문구를 해요체로 통일하고, 딜은 동시에 최대 3개까지 걸 수 있어요.",
+    "하위 탭에서 뒤로가기를 누르면 메인 탭으로 먼저 돌아가요.",
+    "프로필 사진을 내 폰에서 고를 수 있고, 20KB 이하 초소형 이미지로 가족 기기에 동기화돼요."
   ],
-  "file": "WishPang_v0.4-debug.apk",
-  "url": "https://github.com/youngma2/wishpang-releases/releases/download/v0.4/WishPang_v0.4-debug.apk",
-  "size": 5195733
+  "file": "WishPang_v0.41-debug.apk",
+  "url": "https://github.com/youngma2/wishpang-releases/releases/download/v0.41/WishPang_v0.41-debug.apk",
+  "size": 5201383
 }
