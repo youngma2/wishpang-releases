@@ -1,0 +1,11 @@
+{
+  "versionCode": 4,
+  "versionName": "0.4",
+  "notes": [
+    "부모 화면에서 새 딜 직접 만들기를 없앴어요. 새 딜은 아이만 제안하고, 부모는 수락하거나 고쳐서 제안만 해요.",
+    "앱을 열 때 새 버전이 있으면 업데이트 안내가 떠요. 옵션 탭 [업데이트 확인]으로도 확인할 수 있어요."
+  ],
+  "file": "WishPang_v0.4-debug.apk",
+  "url": "https://github.com/youngma2/wishpang-releases/releases/download/v0.4/WishPang_v0.4-debug.apk",
+  "size": 5195090
+}
