@@ -1,14 +1,14 @@
 {
-  "versionCode": 5,
-  "versionName": "0.41",
+  "versionCode": 6,
+  "versionName": "0.42",
   "notes": [
-    "옵션 탭에 [테스트 데이터 초기화] 버튼을 넣었어요. 누르면 데모 기록이 처음 샘플 상태로 돌아가요.",
-    "아이 [엄마·아빠께 똑똑!] 확인 부탁과 24시간 미확인 시 자동 합격, 사진 최대 7일 임시 보관 후 삭제를 넣었어요.",
-    "아이 화면 문구를 해요체로 통일하고, 딜은 동시에 최대 3개까지 걸 수 있어요.",
-    "하위 탭에서 뒤로가기를 누르면 메인 탭으로 먼저 돌아가요.",
-    "프로필 사진을 내 폰에서 고를 수 있고, 20KB 이하 초소형 이미지로 가족 기기에 동기화돼요."
+    "하단 메뉴를 위시·쿠폰·상점·옵션 4탭으로 단순화하고, A/B 스킨 아이콘과 배너 광고 자리를 넣었어요.",
+    "딜 만들기가 3단계 마법사로 바뀌고 습관을 최대 3개까지 묶어 각개 동일 성공 기준으로 판정해요.",
+    "딜 조율 히스토리 최신순·변동 이력과 전송 전 확인 팝업, 보낸 뒤 1분 되돌리기를 넣었어요.",
+    "딜 성사! 팝업 일러스트 3종과 Chéri Mate(중·고등학생 연인 / 20대 연인 / 30대 부부) 모드를 추가했어요.",
+    "손님(옵저버) 모드·카톡 선물 결제 데모·상점 미리보기와 조르기 한마디를 추가했어요."
   ],
-  "file": "WishPang_v0.41-debug.apk",
-  "url": "https://github.com/youngma2/wishpang-releases/releases/download/v0.41/WishPang_v0.41-debug.apk",
-  "size": 5201383
+  "file": "WishPang_v0.42-debug.apk",
+  "url": "https://github.com/youngma2/wishpang-releases/releases/download/v0.42/WishPang_v0.42-debug.apk",
+  "size": 6056162
 }
